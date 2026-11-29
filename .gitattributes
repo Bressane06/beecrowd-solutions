@@ -1,0 +1,11 @@
+*.sql linguist-detectable=true
+*.sql linguist-language=PLSQL
+
+*.pks linguist-detectable=true
+*.pks linguist-language=PLSQL
+
+*.pkb linguist-detectable=true
+*.pkb linguist-language=PLSQL
+
+*.pls linguist-detectable=true
+*.pls linguist-language=PLSQL
