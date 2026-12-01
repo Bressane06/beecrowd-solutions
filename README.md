@@ -1,6 +1,6 @@
 # beecrowdExercises
 
-Este repositório foi criado com o intuito de estudos e prática de resolução de exercícios da plataforma Beecrowd.
+Repositório de soluções de exercícios da plataforma Beecrowd para fins de estudo e aprendizado, sem finalidade comercial.
 
 ## Meu perfil no Beecrowd
 
@@ -27,6 +27,7 @@ Este repositório foi criado com o intuito de estudos e prática de resolução 
 - [1016 - Distância](Iniciante/nivel1/1016%20-%20Dist%C3%A2ncia.c)
 - [1017 - Gasto de Combustível](Iniciante/nivel1/1017%20-%20Gasto%20de%20Combust%C3%ADvel.cpp)
 - [1019 - Conversão de Tempo](Iniciante/nivel1/1019%20-%20Convers%C3%A3o%20de%20Tempo.cpp)
+- [1038 - Lanche](Iniciante/nivel1/1038%20-%20Lanche.cpp)
 - [1143 - Quadrado e ao Cubo](Iniciante/nivel1/1143%20-%20Quadrado%20e%20ao%20Cubo.cpp)
 - [1144 - Sequência Lógica](Iniciante/nivel1/1144%20-%20Sequ%C3%AAncia%20L%C3%B3gica.cpp)
 - [1153 - Fatorial Simples](Iniciante/nivel1/1153%20-%20Fatorial%20Simples.c)
@@ -47,6 +48,10 @@ Este repositório foi criado com o intuito de estudos e prática de resolução 
 
 #### Nível 2
 
+- [1020 - Idade em Dias](Iniciante/nivel2/1020%20-%20Idade%20em%20Dias.cpp)
+- [1035 - Teste de Seleção 1](Iniciante/nivel2/1035%20-%20Teste%20de%20Sele%C3%A7%C3%A3o%201.cpp)
+- [1042 - Sort Simples](Iniciante/nivel2/1042%20-%20Sort%20Simples.cpp)
+- [3536 - Itens do baú](Iniciante/nivel2/3536%20-%20Itens%20do%20ba%C3%BA.cpp)
 - [Área](Iniciante/nivel2/area.cpp)
 - [Esfera](Iniciante/nivel2/esfera.c)
 - [Média 2](Iniciante/nivel2/media2.py)
@@ -55,12 +60,19 @@ Este repositório foi criado com o intuito de estudos e prática de resolução 
 
 #### Nível 3
 
+- [1036 - Fórmula de Bhaskara](Iniciante/nivel3/1036%20-%20F%C3%B3rmula%20de%20Bhaskara.cpp)
+- [1037 - Intervalo](Iniciante/nivel3/1037%20-%20Intervalo.cpp)
+- [1041 - Coordenadas de um Ponto](Iniciante/nivel3/1041%20-%20Coordenadas%20de%20um%20Ponto.cpp)
 - [Cálculo Simples](Iniciante/nivel3/calculoSimples.py)
 - [O Maior](Iniciante/nivel3/oMaior.cpp)
 
 #### Nível 4
 
 - [1018 - Cédulas](Iniciante/nivel4/1018%20-%20C%C3%A9dulas.cpp)
+
+#### Nível 5
+
+- [1040 - Média 3](Iniciante/nivel5/1040%20-%20M%C3%A9dia%203.cpp)
 
 #### Nível 6
 
