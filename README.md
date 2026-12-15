@@ -58,6 +58,8 @@ Repositório de soluções de exercícios da plataforma Beecrowd para fins de es
 - [1042 - Sort Simples](Iniciante/nivel2/1042%20-%20Sort%20Simples.cpp)
 - [1043 - Triângulo](Iniciante/nivel2/1043%20-%20Tri%C3%A2ngulo.cpp)
 - [1044 - Múltiplos](Iniciante/nivel2/1044%20-%20M%C3%BAltiplos.cpp)
+- [1046 - Tempo de Jogo](Iniciante/nivel2/1046%20-%20Tempo%20de%20Jogo.cpp)
+- [1048 - Aumento de Salário](Iniciante/nivel2/1048%20-%20Aumento%20de%20Sal%C3%A1rio.py)
 - [3536 - Itens do baú](Iniciante/nivel2/3536%20-%20Itens%20do%20ba%C3%BA.cpp)
 
 #### Nível 3
@@ -67,10 +69,12 @@ Repositório de soluções de exercícios da plataforma Beecrowd para fins de es
 - [1036 - Fórmula de Bhaskara](Iniciante/nivel3/1036%20-%20F%C3%B3rmula%20de%20Bhaskara.cpp)
 - [1037 - Intervalo](Iniciante/nivel3/1037%20-%20Intervalo.cpp)
 - [1041 - Coordenadas de um Ponto](Iniciante/nivel3/1041%20-%20Coordenadas%20de%20um%20Ponto.cpp)
+- [1049 - Animal](Iniciante/nivel3/1049%20-%20Animal.cpp)
 
 #### Nível 4
 
 - [1018 - Cédulas](Iniciante/nivel4/1018%20-%20C%C3%A9dulas.cpp)
+- [1045 - Tipos de Triângulos](Iniciante/nivel4/1045%20-%20Tipos%20de%20Tri%C3%A2ngulos.cpp)
 
 #### Nível 5
 
