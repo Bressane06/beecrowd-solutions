@@ -29,6 +29,12 @@ Repositório de soluções de exercícios da plataforma Beecrowd para fins de es
 - [1017 - Gasto de Combustível](Iniciante/nivel1/1017%20-%20Gasto%20de%20Combust%C3%ADvel.cpp)
 - [1019 - Conversão de Tempo](Iniciante/nivel1/1019%20-%20Convers%C3%A3o%20de%20Tempo.cpp)
 - [1038 - Lanche](Iniciante/nivel1/1038%20-%20Lanche.cpp)
+- [1059 - Números Pares](Iniciante/nivel1/1059%20-%20N%C3%BAmeros%20Pares.cpp)
+- [1060 - Números Positivos](Iniciante/nivel1/1060%20-%20N%C3%BAmeros%20Positivos.cpp)
+- [1065 - Pares entre Cinco Números](Iniciante/nivel1/1065%20-%20Pares%20entre%20Cinco%20N%C3%BAmeros.c)
+- [1066 - Pares, Ímpares, Positivos e Negativos](Iniciante/nivel1/1066%20-%20Pares%2C%20%C3%8Dmpares%2C%20Positivos%20e%20Negativos.c)
+- [1067 - Números Ímpares](Iniciante/nivel1/1067%20-%20N%C3%BAmeros%20%C3%8Dmpares.c)
+- [1070 - Seis Números Ímpares](Iniciante/nivel1/1070%20-%20Seis%20N%C3%BAmeros%20%C3%8Dmpares.c)
 - [1143 - Quadrado e ao Cubo](Iniciante/nivel1/1143%20-%20Quadrado%20e%20ao%20Cubo.cpp)
 - [1144 - Sequência Lógica](Iniciante/nivel1/1144%20-%20Sequ%C3%AAncia%20L%C3%B3gica.cpp)
 - [1153 - Fatorial Simples](Iniciante/nivel1/1153%20-%20Fatorial%20Simples.c)
@@ -60,6 +66,11 @@ Repositório de soluções de exercícios da plataforma Beecrowd para fins de es
 - [1044 - Múltiplos](Iniciante/nivel2/1044%20-%20M%C3%BAltiplos.cpp)
 - [1046 - Tempo de Jogo](Iniciante/nivel2/1046%20-%20Tempo%20de%20Jogo.cpp)
 - [1048 - Aumento de Salário](Iniciante/nivel2/1048%20-%20Aumento%20de%20Sal%C3%A1rio.py)
+- [1050 - DDD](Iniciante/nivel2/1050%20-%20DDD.cpp)
+- [1051 - Imposto de Renda](Iniciante/nivel2/1051%20-%20Imposto%20de%20Renda.cpp)
+- [1052 - Mês](Iniciante/nivel2/1052%20-%20M%C3%AAs.py)
+- [1064 - Positivos e Média](Iniciante/nivel2/1064%20-%20Positivos%20e%20M%C3%A9dia.cpp)
+- [1071 - Soma de Impares Consecutivos I](Iniciante/nivel2/1071%20-%20Soma%20de%20Impares%20Consecutivos%20I.cpp)
 - [3536 - Itens do baú](Iniciante/nivel2/3536%20-%20Itens%20do%20ba%C3%BA.cpp)
 
 #### Nível 3
@@ -70,6 +81,7 @@ Repositório de soluções de exercícios da plataforma Beecrowd para fins de es
 - [1037 - Intervalo](Iniciante/nivel3/1037%20-%20Intervalo.cpp)
 - [1041 - Coordenadas de um Ponto](Iniciante/nivel3/1041%20-%20Coordenadas%20de%20um%20Ponto.cpp)
 - [1049 - Animal](Iniciante/nivel3/1049%20-%20Animal.cpp)
+- [1061 - Tempo de um Evento](Iniciante/nivel3/1061%20-%20Tempo%20de%20um%20Evento.cpp)
 
 #### Nível 4
 
