@@ -166,6 +166,11 @@ Repositório de soluções de exercícios da plataforma Beecrowd para fins de es
 #### Nível 5
 
 - [1024 - Criptografia](String/nivel5/1024%20-%20Criptografia.py)
+- [1120 - Revisão de Contrato](String/nivel5/1120%20-%20Revis%C3%A3o%20de%20Contrato.cpp)
+
+#### Nível 10
+
+- [1141 - Cultivando Strings](String/nivel5/nivel10/1141%20-%20Cultivando%20Strings.cpp)
 
 ### SQL
 
